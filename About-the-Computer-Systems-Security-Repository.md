@@ -21,4 +21,4 @@ This project is intended for educational purposes only. The simulated phishing a
 Community Resources
 University of the Incarnate Word Cybersecurity Program: [[text](url)](https://www.uiw.edu/smse/academics/undergraduate/cyber-security-systems/)
 
-Cyber Systems Security Project Expectations: [[text](url)](file:///C:/Users/Mia%20Gonzalez/Downloads/CIS_3353_Group_Project_Kick-off_Guide.pdf)file:///C:/Users/Mia%20Gonzalez/Downloads/[CIS_3353_Group_Project_Kick-off_Guide.pdf](file:///C:/Users/Mia%20Gonzalez/Downloads/CIS_3353_Group_Project_Kick-off_Guide.pdf)
+Cyber Systems Security Project Expectations: 
