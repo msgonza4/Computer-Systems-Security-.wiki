@@ -30,9 +30,7 @@ Team Members | Caylan Barnes, Mia Gonzalez, & Nick Ortiz.
 Item No. | Description of Evidence | Location/Source | Role/Source IP
 -- | -- | -- | --
 E-001 | Phishing Page Screenshot: Visual proof of the fake login page. | Internal Web Server (PC2 in VLAN20) 8 | Hosted in Guest VLAN (192.168.20.x)
-
 E-002 | Credential Capture Output: Log file showing the captured dummy credentials. | Internal Web Server (PC2 in VLAN20) 99 | Hosted in Guest VLAN (192.168.20.x)
-
 E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traffic. | Logging Server (PC3 in VLAN30) 10 | Hosted in IoT VLAN (192.168.30.x)
 
 
