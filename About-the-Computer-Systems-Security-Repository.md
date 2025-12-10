@@ -39,7 +39,7 @@ E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traf
 
 
 
-**### Acquisition and Integrity**
+### ****### Acquisition and Integrity****
 
 Evidence Item | Action Taken | Handled By | 
 
