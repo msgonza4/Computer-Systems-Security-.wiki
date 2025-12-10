@@ -42,7 +42,6 @@ E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traf
 Artifact | Finding | Purpose
 -- | -- | --
 Fake Login Page (E-001) | A training-safe phishing lure was created and clicked, loading a fake login page (See  16161616). | Confirmed the ability to deceive users and host the simulation safely17.
-
 Credential Capture Log (E-002) | Entering dummy credentials (e.g., student01 / Training123) resulted in the server successfully capturing the attempt18181818. | Demonstrated the confidentiality risk of credential theft19191919.
 
 
@@ -51,7 +50,6 @@ Credential Capture Log (E-002) | Entering dummy credentials (e.g., student01 / T
 ### **Timeline of Events**
 
 Date/Time | Activity | Component/VM Involved | Team Contribution
-
 -- | -- | -- | --
 Setup Phase |   |   |  
 [12/1/2025] | Virtual environment built and segmented2828. | VirtualBox | Nick Ortiz (Development)
