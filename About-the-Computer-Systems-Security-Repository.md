@@ -53,25 +53,16 @@ Date/Time | Activity | Component/VM Involved | Team Contribution
 -- | -- | -- | --
 Setup Phase |   |   |  
 [12/1/2025] | Virtual environment built and segmented2828. | VirtualBox | Nick Ortiz (Development)
-
 [11/26/25] | Defined VLANs (10-Internal, 20-Guest, 30-IoT)2929. | Network Architecture | Mia Gonzalez (Research)
-
 [12/4/25] | VMs configured with static IPs and assigned to respective VLANs30. | PC1, PC2, PC3 31 | Nick Ortiz (Development)
-
 [12/2/2025 | Windows Firewall rules implemented to restrict lateral movement32323232. | Windows VMs | Nick Ortiz (Development)
-
 Execution Phase |   |   |  
 2025-12-06 | Connectivity Validation: Executed ping and curl tests. | PC1, PC2, PC3 | Mia Gonzalez (Research)
-
 2025-12-06 | Confirmed Same-VLAN success and Cross-VLAN block (Evidence E-003)33. | Firewall Logs | Mia Gonzalez (Research)
-
 2025-12-06 | Phishing Simulation: User clicked the lure and loaded the fake login page (Evidence E-001)34343434. | Internal Client $\to$ Phishing Server | Nick Ortiz (Development)
-
 2025-12-06 | User entered dummy credentials, which were captured (Evidence E-002)35. | Phishing Server | Nick Ortiz (Development)
-
 Reporting Phase |   |   |  
 [12/7/2025] | All evidence (logs, screenshots) compiled and documented. | Secure Storage | Caylan Barnes (Reporting)
-
 [12/7/2025] | Final Forensic Report drafted, incorporating all findings. | Final Report Document | Caylan Barnes (Reporting)
 
 
