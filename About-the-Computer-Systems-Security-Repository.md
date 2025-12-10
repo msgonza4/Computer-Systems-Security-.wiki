@@ -16,15 +16,6 @@ This project directly illustrates the real-world consequences of social engineer
 The core of this project is to highlight how unauthorized individuals can gain access to information that should be accessible only to approved users.
 
 
-##  Casebook Table of Contents
-Document | Focus | Status
--- | -- | --
-[[Chain of Custody]] | Documents the secure handling of evidence (logs and code). | Complete
-[[Evidence Analysis]] | Details the examination of the phishing page, logs, and firewall controls. | Complete
-[[Timeline of Events]] | Reconstructs the steps of the simulated attack and defense validation. | Complete
-[[Final Report]] | The concluding forensic report summarizing findings and lessons learned. | Complete
-
-
 ##  Case Summary (Brief)
 Category | Detail
 -- | --
@@ -33,71 +24,64 @@ Core Goal | Demonstrate how segmentation, firewalls, and controlled phishing sim
 Key Objectives | Create isolated VLANs (Internal, Guest, IoT); implement firewall rules; host phishing simulation safely; and validate connectivity and log security events5.
 Team Members | Caylan Barnes, Mia Gonzalez, & Nick Ortiz.
 
-Evidence Identification
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+Chain of Custody
+
 Item No. | Description of Evidence | Location/Source | Role/Source IP
 -- | -- | -- | --
+
 E-001 | Phishing Page Screenshot: Visual proof of the fake login page. | Internal Web Server (PC2 in VLAN20) 8 | Hosted in Guest VLAN (192.168.20.x)
+
 E-002 | Credential Capture Output: Log file showing the captured dummy credentials. | Internal Web Server (PC2 in VLAN20) 99 | Hosted in Guest VLAN (192.168.20.x)
+
 E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traffic. | Logging Server (PC3 in VLAN30) 10 | Hosted in IoT VLAN (192.168.30.x)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-
 Acquisition and Integrity
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Evidence Item | Action Taken | Handled By |
+
+Evidence Item | Action Taken | Handled By | 
+
 -- | -- | -- | --
 E-001, E-002 | Captured screenshots and retrieved log files demonstrating the phishing attack and capture1212. | Nick Ortiz (Development) | 
+
 E-003 | Retrieved and reviewed the firewall logs showing all dropped packets131313. | Mia Gonzalez (Research) | 
+
 All Evidence | Stored in a documented, secure location for report generation. | Caylan Barnes (Reporting) | 
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
-Evidence Analysis
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Artifact | Finding | Purpose
 -- | -- | --
 Fake Login Page (E-001) | A training-safe phishing lure was created and clicked, loading a fake login page (See  16161616). | Confirmed the ability to deceive users and host the simulation safely17.
+
 Credential Capture Log (E-002) | Entering dummy credentials (e.g., student01 / Training123) resulted in the server successfully capturing the attempt18181818. | Demonstrated the confidentiality risk of credential theft19191919.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 Timeline of Events
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Date/Time | Activity | Component/VM Involved | Team Contribution
+
 -- | -- | -- | --
 Setup Phase |   |   |  
 [12/1/2025] | Virtual environment built and segmented2828. | VirtualBox | Nick Ortiz (Development)
+
 [11/26/25] | Defined VLANs (10-Internal, 20-Guest, 30-IoT)2929. | Network Architecture | Mia Gonzalez (Research)
+
 [12/4/25] | VMs configured with static IPs and assigned to respective VLANs30. | PC1, PC2, PC3 31 | Nick Ortiz (Development)
+
 [12/2/2025 | Windows Firewall rules implemented to restrict lateral movement32323232. | Windows VMs | Nick Ortiz (Development)
+
 Execution Phase |   |   |  
 2025-12-06 | Connectivity Validation: Executed ping and curl tests. | PC1, PC2, PC3 | Mia Gonzalez (Research)
+
 2025-12-06 | Confirmed Same-VLAN success and Cross-VLAN block (Evidence E-003)33. | Firewall Logs | Mia Gonzalez (Research)
+
 2025-12-06 | Phishing Simulation: User clicked the lure and loaded the fake login page (Evidence E-001)34343434. | Internal Client $\to$ Phishing Server | Nick Ortiz (Development)
+
 2025-12-06 | User entered dummy credentials, which were captured (Evidence E-002)35. | Phishing Server | Nick Ortiz (Development)
+
 Reporting Phase |   |   |  
 [12/7/2025] | All evidence (logs, screenshots) compiled and documented. | Secure Storage | Caylan Barnes (Reporting)
+
 [12/7/2025] | Final Forensic Report drafted, incorporating all findings. | Final Report Document | Caylan Barnes (Reporting)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 Final Report
 Throughout this semester, our team has investigated confidential phishing. Our simulation examined how an attack could be orchestrated through phishing emails, leading to an unsafe site. This site simulated a UIW login page, yet instead took the victims' information when they attempted to log in. Our team divided the roles amongst us to best suit our specialties. Gonzalez took the role of Project Leader/ Manager, Ortiz took the role of System Architect/ Engineer, and Barnes took the role of Security Analyst/ Documentation Lead. In all, our team shared the responsibilities between us, assisting and aiding our teammates when needed. We meet throughout the semester to discuss our projects’ progress and to maintain our goals and expectations.  
