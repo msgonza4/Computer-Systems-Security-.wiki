@@ -24,7 +24,9 @@ Core Goal | Demonstrate how segmentation, firewalls, and controlled phishing sim
 Key Objectives | Create isolated VLANs (Internal, Guest, IoT); implement firewall rules; host phishing simulation safely; and validate connectivity and log security events5.
 Team Members | Caylan Barnes, Mia Gonzalez, & Nick Ortiz.
 
-Chain of Custody
+
+
+### **Chain of Custody**
 
 Item No. | Description of Evidence | Location/Source | Role/Source IP
 -- | -- | -- | --
@@ -35,7 +37,9 @@ E-002 | Credential Capture Output: Log file showing the captured dummy credentia
 
 E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traffic. | Logging Server (PC3 in VLAN30) 10 | Hosted in IoT VLAN (192.168.30.x)
 
-Acquisition and Integrity
+
+
+**### Acquisition and Integrity**
 
 Evidence Item | Action Taken | Handled By | 
 
@@ -54,7 +58,9 @@ Fake Login Page (E-001) | A training-safe phishing lure was created and clicked,
 Credential Capture Log (E-002) | Entering dummy credentials (e.g., student01 / Training123) resulted in the server successfully capturing the attempt18181818. | Demonstrated the confidentiality risk of credential theft19191919.
 
 
-Timeline of Events
+
+
+### **Timeline of Events**
 
 Date/Time | Activity | Component/VM Involved | Team Contribution
 
@@ -83,7 +89,7 @@ Reporting Phase |   |   |  
 [12/7/2025] | Final Forensic Report drafted, incorporating all findings. | Final Report Document | Caylan Barnes (Reporting)
 
 
-Final Report
+**### Final Report**
 Throughout this semester, our team has investigated confidential phishing. Our simulation examined how an attack could be orchestrated through phishing emails, leading to an unsafe site. This site simulated a UIW login page, yet instead took the victims' information when they attempted to log in. Our team divided the roles amongst us to best suit our specialties. Gonzalez took the role of Project Leader/ Manager, Ortiz took the role of System Architect/ Engineer, and Barnes took the role of Security Analyst/ Documentation Lead. In all, our team shared the responsibilities between us, assisting and aiding our teammates when needed. We meet throughout the semester to discuss our projects’ progress and to maintain our goals and expectations.  
 
 Like previously mentioned, our project was over a confidential phishing simulation. We applied core concepts learned throughout the semester; we used core Security+ concepts to simulate a realistic network security scenario. We built our simulation through Windows VirtualBox, where we implemented firewall rules, our phishing demo, and our validation testing. From this, we’ve gathered and documented our architecture, evidence, and troubleshooting when we ran into errors. In all, this project demonstrates how segmentation, firewalls, and controlled phishing simulations work together to protect confidentiality in a realistic virtual environment. Through the simulation, we isolated VLANs that were being accessed through the phishing site and implemented firewall rules restricting lateral movement. Our goal was to design and secure a small network while safely demonstrating how phishing attempts can compromise users if security controls are not in place.  
