@@ -39,18 +39,6 @@ E-003 | Firewall Log Entries: Log showing DROP/BLOCK actions for cross-VLAN traf
 
 
 
-### ****### Acquisition and Integrity****
-
-Evidence Item | Action Taken | Handled By | 
-
--- | -- | -- | --
-E-001, E-002 | Captured screenshots and retrieved log files demonstrating the phishing attack and capture1212. | Nick Ortiz (Development) | 
-
-E-003 | Retrieved and reviewed the firewall logs showing all dropped packets131313. | Mia Gonzalez (Research) | 
-
-All Evidence | Stored in a documented, secure location for report generation. | Caylan Barnes (Reporting) | 
-
-
 Artifact | Finding | Purpose
 -- | -- | --
 Fake Login Page (E-001) | A training-safe phishing lure was created and clicked, loading a fake login page (See  16161616). | Confirmed the ability to deceive users and host the simulation safely17.
